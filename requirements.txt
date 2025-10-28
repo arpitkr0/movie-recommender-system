@@ -1,0 +1,6 @@
+streamlit
+numpy
+pandas
+requests
+ipykernel
+scikit-learn
